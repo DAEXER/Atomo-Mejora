@@ -1,0 +1,102 @@
+/* Fondo */
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background: #0d1117;
+  margin: 0;
+  color: white;
+  font-family: Arial, sans-serif;
+}
+
+/* Contenedor del átomo */
+.atom {
+  position: relative;
+  width: 300px;
+  height: 300px;
+}
+
+/* Núcleo */
+.nucleus {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  display: grid;
+  grid-template-columns: repeat(2, 25px);
+  gap: 5px;
+}
+
+.proton, .neutron {
+  width: 25px;
+  height: 25px;
+  border-radius: 50%;
+}
+
+.proton {
+  background: #ff4444;
+  box-shadow: 0 0 15px #ff4444;
+}
+
+.neutron {
+  background: #aaa;
+  box-shadow: 0 0 15px #888;
+}
+
+/* Órbitas */
+.orbit {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  border: 1px solid rgba(255,255,255,0.3);
+  border-radius: 50%;
+  transform: translate(-50%, -50%);
+}
+
+.orbit-1 {
+  width: 120px;
+  height: 80px;
+  animation: rotate1 6s linear infinite;
+}
+
+.orbit-2 {
+  width: 180px;
+  height: 120px;
+  animation: rotate2 10s linear infinite;
+}
+
+.orbit-3 {
+  width: 240px;
+  height: 160px;
+  animation: rotate3 14s linear infinite;
+}
+
+/* Electrones */
+.electron {
+  position: absolute;
+  top: 0;
+  left: 50%;
+  width: 15px;
+  height: 15px;
+  background: #00aaff;
+  border-radius: 50%;
+  transform: translate(-50%, -50%);
+  box-shadow: 0 0 10px #00aaff;
+}
+
+/* Animaciones */
+@keyframes rotate1 {
+  from { transform: translate(-50%, -50%) rotate(0deg); }
+  to   { transform: translate(-50%, -50%) rotate(360deg); }
+}
+
+@keyframes rotate2 {
+  from { transform: translate(-50%, -50%) rotate(0deg); }
+  to   { transform: translate(-50%, -50%) rotate(-360deg); }
+}
+
+@keyframes rotate3 {
+  from { transform: translate(-50%, -50%) rotate(0deg); }
+  to   { transform: translate(-50%, -50%) rotate(360deg); }
+}
